@@ -63,3 +63,11 @@ display(spark.sql(f"""
     SELECT count(*) AS order_records
     FROM read_files('{base}/orders/', format => 'json')
 """))
+
+# COMMAND ----------
+
+# MAGIC %md
+# MAGIC #Testing git branch example-git
+
+# COMMAND ----------
+
